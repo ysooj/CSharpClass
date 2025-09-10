@@ -1,14 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\CSharpClass\\Program\\",
+  "WorkspaceRootPath": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\administrator\\desktop\\csharpclass\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\administrator\\desktop\\csharpclass\\program\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\charcoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:charcoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\knife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:knife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|c:\\users\\82103\\onedrive\\\uBC14\uD0D5 \uD654\uBA74\\csharpclass\\program\\potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FD708-CEFB-4C04-8A28-035C221F6131}|Program.csproj|solutionrelative:potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,25 +42,78 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Stat.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CSharpClass\\Program\\Stat.cs",
-              "RelativeDocumentMoniker": "Stat.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CSharpClass\\Program\\Stat.cs",
-              "RelativeToolTip": "Stat.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Charcoal.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Charcoal.cs",
+              "RelativeDocumentMoniker": "Charcoal.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Charcoal.cs",
+              "RelativeToolTip": "Charcoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T11:42:57.48Z"
+              "WhenOpened": "2025-09-10T08:12:09.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Potion.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Potion.cs",
+              "RelativeDocumentMoniker": "Potion.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Potion.cs",
+              "RelativeToolTip": "Potion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:06:52.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Knife.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Knife.cs",
+              "RelativeDocumentMoniker": "Knife.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Knife.cs",
+              "RelativeToolTip": "Knife.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:04:13.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Item.cs",
+              "RelativeDocumentMoniker": "Item.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Item.cs",
+              "RelativeToolTip": "Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:54:55.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Stat.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Stat.cs",
+              "RelativeDocumentMoniker": "Stat.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Stat.cs",
+              "RelativeToolTip": "Stat.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T11:42:57.48Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\CSharpClass\\Program\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\CSharpClass\\Program\\Program.cs",
+              "ToolTip": "C:\\Users\\82103\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\CSharpClass\\Program\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwDEAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T11:21:18.629Z",
               "EditorCaption": ""

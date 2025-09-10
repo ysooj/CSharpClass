@@ -27,6 +27,30 @@
 
             stat.Describe();
             #endregion
+
+            #region 추상 클래스
+
+            int count = 0;
+
+            Item[] item = new Item[3];
+
+            item[0] = new Knife();
+            item[1] = new Potion();
+            item[2] = new Charcoal();
+
+            while (true)
+            {
+                ConsoleKeyInfo consoleKeyInfo = Console.ReadKey();
+
+                if (consoleKeyInfo.Key == ConsoleKey.Spacebar)
+                {
+                    item[count].Activate();
+
+                    count = (count + 1) % item.Length;
+                }
+            }
+
+            #endregion
         }
     }
 }
